@@ -1,0 +1,59 @@
+{
+ "note": "big: first line of the screen, small: second line. One of them is picked each time. The first line of gettingIn, bridge and end is what the screen says today; for the launch the screen keeps its own Look left! / Look right!, these lines can stand under it.",
+ "gettingIn": [
+  {
+   "big": "Hello!",
+   "small": "Sit back and enjoy {name}."
+  },
+  {
+   "big": "Welcome in!",
+   "small": "No driver. No hurry."
+  },
+  {
+   "big": "Best seat in town",
+   "small": "I drive, you look."
+  }
+ ],
+ "bridge": [
+  {
+   "big": "Best view",
+   "small": "in the city"
+  },
+  {
+   "big": "Over the water",
+   "small": "Look left. Now look right."
+  },
+  {
+   "big": "Slow part",
+   "small": "Views like this need time."
+  }
+ ],
+ "launch": [
+  {
+   "big": "Look up!",
+   "small": "A rocket is starting."
+  },
+  {
+   "big": "Three, two, one ...",
+   "small": "Wait for it to come back."
+  },
+  {
+   "big": "Going up!",
+   "small": "The tower will catch it."
+  }
+ ],
+ "end": [
+  {
+   "big": "You were a great passenger",
+   "small": ""
+  },
+  {
+   "big": "That was {name}",
+   "small": "One more round?"
+  },
+  {
+   "big": "Last stop",
+   "small": "Or the first one. You decide."
+  }
+ ]
+}

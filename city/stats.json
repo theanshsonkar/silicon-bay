@@ -1,0 +1,8 @@
+{
+ "note": "Visitor numbers. site: only this address counts; a copy of the project somewhere else sends nothing (put your own address and key here). key: the public project key of PostHog (starts with phc_, it is meant to be seen; never one that starts with phx_). address: https://eu.i.posthog.com or https://us.i.posthog.com, whichever the project has. counter: an address that answers with the number of people here now, as 127 or as {\"now\":127}. Empty key: nothing is sent. Empty counter: nothing is asked, no pill. In the PostHog project also switch on: Discard client IP data.",
+ "site": "silicon-bay.pages.dev",
+ "key": "phc_rHkACR8H3WTtmMwFrvKmFkGAHUNjw9hrissjz5YKAMhb",
+ "address": "https://us.i.posthog.com",
+ "counter": "",
+ "every": 30
+}

@@ -1,0 +1,6 @@
+// Cloudflare: the finished website is only files, there is no server
+{
+  "name": "silicon-bay",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./site" }
+}

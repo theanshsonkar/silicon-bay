@@ -1,0 +1,75 @@
+/** What lies where in the sound files. Generated, not written by hand. Times in seconds.
+ *  first: where the decoded file begins to sound; a browser that leaves the empty start of an mp3 in is found out by it. gain brings every sound to the same level (loops .05 rms, others .1 in the loudest fifth of a second). tone: midi note of the recording */
+export interface Cut {
+  file: string
+  at: number
+  len: number
+  gain: number
+  loop?: boolean
+  tone?: number
+}
+export const FILES: Record<string, { first: number; seconds: number; bytes: number }> = {
+  beat: { first: 0.0, seconds: 10.63479, bytes: 53592 },
+  street: { first: 0.0, seconds: 17.2, bytes: 138048 },
+  cab: { first: 0.0, seconds: 8.2, bytes: 49584 },
+  fans: { first: 0.0, seconds: 7.2, bytes: 43536 },
+  charge: { first: 0.0, seconds: 4.2, bytes: 17088 },
+  opening: { first: 0.0, seconds: 23.0, bytes: 369102 },
+  liftoff: { first: 0.0494, seconds: 10.5, bytes: 84480 },
+  burn: { first: 0.0199, seconds: 5.2, bytes: 42048 },
+  cheer: { first: 0.0346, seconds: 5.0, bytes: 40512 },
+  band: { first: 0.0001, seconds: 5.4, bytes: 43584 },
+  small: { first: 0.0, seconds: 41.40812, bytes: 290328 },
+}
+export const CUTS: Record<string, Cut> = {
+  beat: { file: 'beat', at: 0.1, len: 10.434792, gain: 0.4401, loop: true },
+  street: { file: 'street', at: 0.1, len: 17.0, gain: 0.5794, loop: true },
+  cab: { file: 'cab', at: 0.1, len: 8.0, gain: 0.2751, loop: true },
+  fans: { file: 'fans', at: 0.1, len: 7.0, gain: 0.2789, loop: true },
+  charge: { file: 'charge', at: 0.1, len: 4.0, gain: 0.2162, loop: true },
+  opening: { file: 'opening', at: 0, len: 23.0, gain: 0.4762 },
+  liftoff: { file: 'liftoff', at: 0, len: 10.5, gain: 0.4002 },
+  burn: { file: 'burn', at: 0, len: 5.2, gain: 0.5219 },
+  cheer: { file: 'cheer', at: 0, len: 5.0, gain: 1.004 },
+  band: { file: 'band', at: 0, len: 5.4, gain: 0.4949 },
+  pop1: { file: 'small', at: 0.0, len: 0.34, gain: 0.5926, tone: 85.88 },
+  pop2: { file: 'small', at: 0.42, len: 0.32508, gain: 0.8712, tone: 81.59 },
+  pop3: { file: 'small', at: 0.82508, len: 0.34, gain: 0.2616, tone: 76.68 },
+  pop4: { file: 'small', at: 1.24508, len: 0.28225, gain: 0.9902, tone: 83.23 },
+  pop5: { file: 'small', at: 1.60733, len: 0.34, gain: 1.3521, tone: 79.91 },
+  pop6: { file: 'small', at: 2.02733, len: 0.33463, gain: 1.4172, tone: 79.92 },
+  pop7: { file: 'small', at: 2.44196, len: 0.2, gain: 0.7781, tone: 87.71 },
+  pop8: { file: 'small', at: 2.72196, len: 0.08565, gain: 1.2812, tone: 71.92 },
+  low1: { file: 'small', at: 2.8876, len: 1.0, gain: 0.2791, tone: 65.0 },
+  low2: { file: 'small', at: 3.9676, len: 1.0, gain: 0.3283, tone: 65.0 },
+  high1: { file: 'small', at: 5.0476, len: 1.0, gain: 0.5414, tone: 77.0 },
+  high2: { file: 'small', at: 6.1276, len: 1.0, gain: 0.5022, tone: 77.0 },
+  knock1: { file: 'small', at: 7.2076, len: 0.3, gain: 1.0765, tone: 65.0 },
+  knock2: { file: 'small', at: 7.5876, len: 0.3, gain: 1.0765, tone: 65.0 },
+  splash: { file: 'small', at: 7.9676, len: 1.5, gain: 0.6242 },
+  tower1: { file: 'small', at: 9.5476, len: 0.9, gain: 0.5606 },
+  tower2: { file: 'small', at: 10.5276, len: 0.9, gain: 0.4433 },
+  cable: { file: 'small', at: 11.5076, len: 1.5, gain: 0.5217 },
+  sink: { file: 'small', at: 13.0876, len: 2.9, gain: 0.4413 },
+  beep: { file: 'small', at: 16.0676, len: 0.9, gain: 0.3493, tone: 65.0 },
+  caught: { file: 'small', at: 17.0476, len: 2.2, gain: 0.5305 },
+  fanfare: { file: 'small', at: 19.3276, len: 3.4, gain: 0.5287 },
+  giggle1: { file: 'small', at: 22.8076, len: 1.48, gain: 0.5318 },
+  giggle4: { file: 'small', at: 24.3676, len: 0.42, gain: 0.6336 },
+  giggle2: { file: 'small', at: 24.8676, len: 0.76, gain: 0.5007 },
+  giggle3: { file: 'small', at: 25.7076, len: 0.39277, gain: 0.7116 },
+  drip1: { file: 'small', at: 26.18037, len: 0.55, gain: 1.611 },
+  drip2: { file: 'small', at: 26.81037, len: 0.7, gain: 1.66 },
+  drip3: { file: 'small', at: 27.59037, len: 0.70002, gain: 2.0102 },
+  drip4: { file: 'small', at: 28.3704, len: 0.4, gain: 0.9782 },
+  puff1: { file: 'small', at: 28.8504, len: 0.8, gain: 0.4647 },
+  puff2: { file: 'small', at: 29.7304, len: 0.8, gain: 0.4829 },
+  wings1: { file: 'small', at: 30.6104, len: 1.9, gain: 2.7401 },
+  crane1: { file: 'small', at: 32.5904, len: 1.83835, gain: 0.8261 },
+  crane2: { file: 'small', at: 34.50875, len: 1.5194, gain: 0.9322 },
+  'door-open': { file: 'small', at: 36.10815, len: 1.4, gain: 1.0861 },
+  'door-close': { file: 'small', at: 37.58815, len: 1.3, gain: 0.5366 },
+  bird1: { file: 'small', at: 38.96815, len: 0.7, gain: 0.5161 },
+  bird2: { file: 'small', at: 39.74815, len: 0.9, gain: 0.5987 },
+  bird3: { file: 'small', at: 40.72815, len: 0.59998, gain: 0.7868 },
+}

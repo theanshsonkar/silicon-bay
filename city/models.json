@@ -1,0 +1,312 @@
+{
+ "buildings": {
+  "hugging-face": {
+   "from": "../signature/glb/hf",
+   "baked": true
+  },
+  "nvidia": {
+   "from": "../signature/glb/nvidia",
+   "far": [
+    "live_fan"
+   ],
+   "baked": true
+  },
+  "spacex": {
+   "from": "../signature/glb/spacex",
+   "far": [
+    "live_booster",
+    "live_ship",
+    "live_carriage",
+    "live_arm",
+    "live_gantry",
+    "live_clock",
+    "live_tag",
+    "live_steam"
+   ],
+   "baked": true
+  },
+  "anthropic": {
+   "from": "../signature/glb/anthropic",
+   "baked": true
+  },
+  "openai": {
+   "from": "../signature/glb/openai",
+   "far": [
+    "live_truck"
+   ],
+   "baked": true
+  },
+  "github": {
+   "from": "../signature_b/glb/github",
+   "baked": true
+  },
+  "uber": {
+   "from": "../signature_b/glb/uber",
+   "baked": true
+  },
+  "tesla": {
+   "from": "../signature/glb/tesla",
+   "baked": true
+  },
+  "spotify": {
+   "from": "../signature_b/glb/spotify",
+   "baked": true
+  },
+  "google": {
+   "from": "../signature/glb/google",
+   "far": [
+    "live_screen",
+    "live_film"
+   ],
+   "baked": true,
+   "roof": 15.9
+  },
+  "meta": {
+   "from": "../signature/glb/meta",
+   "far": [
+    "live_arm",
+    "live_avatar",
+    "live_leg",
+    "live_muse",
+    "live_thumb"
+   ],
+   "baked": true
+  },
+  "xai": {
+   "from": "../signature/glb/xai",
+   "baked": true
+  },
+  "ycombinator": {
+   "from": "../signature_b/glb/ycombinator",
+   "baked": true
+  },
+  "amazon": {
+   "from": "../signature/glb/amazon",
+   "far": [
+    "live_amazon_drone"
+   ],
+   "baked": true
+  },
+  "netflix": {
+   "from": "../signature/glb/netflix",
+   "far": [
+    "live_netflix_slider",
+    "live_netflix_king",
+    "live_netflix_key"
+   ],
+   "baked": true
+  },
+  "airbnb": {
+   "from": "../signature_b/glb/airbnb",
+   "baked": true
+  },
+  "microsoft": {
+   "from": "../signature/glb/microsoft",
+   "baked": true
+  },
+  "apple": {
+   "from": "../signature/glb/apple",
+   "far": [
+    "live_plug",
+    "live_phone"
+   ],
+   "baked": true
+  },
+  "vercel": {
+   "from": "../signature_b/glb/vercel",
+   "baked": true
+  },
+  "cursor": {
+   "from": "../signature_b/glb/cursor",
+   "baked": true
+  },
+  "elevenlabs": {
+   "from": "../signature_b/glb/elevenlabs",
+   "far": [
+    "live_wave"
+   ],
+   "baked": true
+  },
+  "lovable": {
+   "from": "../signature_b/glb/lovable",
+   "baked": true
+  },
+  "stripe": {
+   "from": "../signature_b/glb/stripe",
+   "baked": true
+  },
+  "reddit": {
+   "from": "../signature_b/glb/reddit",
+   "baked": true
+  },
+  "notion": {
+   "from": "../signature_b/glb/notion",
+   "baked": true
+  },
+  "suno": {
+   "from": "../signature_b/glb/suno",
+   "baked": true
+  },
+  "discord": {
+   "from": "../signature_b/glb/discord",
+   "baked": true
+  },
+  "doordash": {
+   "from": "../signature_b/glb/doordash",
+   "baked": true
+  },
+  "cognition": {
+   "from": "../signature_b/glb/cognition",
+   "baked": true
+  },
+  "figma": {
+   "from": "../signature_b/glb/figma",
+   "baked": true
+  },
+  "replit": {
+   "from": "../signature_b/glb/replit",
+   "baked": true
+  },
+  "midjourney": {
+   "from": "../signature_b/glb/midjourney",
+   "baked": true
+  },
+  "figure": {
+   "from": "../signature_b/glb/figure",
+   "baked": true
+  },
+  "free-1": {
+   "from": "../signature/glb/plot_big",
+   "baked": true,
+   "only": [
+    "live_plot_text"
+   ]
+  },
+  "free-2": {
+   "from": "../signature/glb/plot_big",
+   "baked": true,
+   "only": [
+    "live_plot_text"
+   ]
+  },
+  "free-3": {
+   "from": "../signature/glb/plot",
+   "baked": true,
+   "only": [
+    "live_plot_text"
+   ]
+  },
+  "free-4": {
+   "from": "../signature/glb/plot",
+   "baked": true,
+   "only": [
+    "live_plot_text"
+   ]
+  },
+  "free-5": {
+   "from": "../signature/glb/plot",
+   "baked": true,
+   "only": [
+    "live_plot_text"
+   ]
+  },
+  "free-6": {
+   "from": "../signature/glb/plot",
+   "baked": true,
+   "only": [
+    "live_plot_text"
+   ]
+  },
+  "free-7": {
+   "from": "../signature/glb/plot",
+   "baked": true,
+   "only": [
+    "live_plot_text"
+   ]
+  },
+  "free-8": {
+   "from": "../signature/glb/plot",
+   "baked": true,
+   "only": [
+    "live_plot_text"
+   ]
+  },
+  "free-9": {
+   "from": "../signature/glb/plot",
+   "baked": true,
+   "only": [
+    "live_plot_text"
+   ]
+  },
+  "duolingo": {
+   "from": "../signature/next/glb/duolingo",
+   "far": [
+    "live_duo_head"
+   ],
+   "baked": true
+  },
+  "snapchat": {
+   "from": "../signature/next/glb/snapchat",
+   "far": [
+    "live_snap_ghost",
+    "live_snap_hotdog"
+   ],
+   "baked": true
+  },
+  "zoom": {
+   "from": "../signature_b/glb/zoom",
+   "far": [
+    "live_zoom_bubble"
+   ],
+   "baked": true
+  },
+  "pinterest": {
+   "from": "../signature_b/glb/pinterest",
+   "far": [
+    "live_pinterest_pin"
+   ],
+   "baked": true
+  },
+  "crane4": {
+   "from": "../signature_c/glb/crane4",
+   "far": [
+    "live_crane"
+   ],
+   "baked": true
+  },
+  "crane5": {
+   "from": "../signature_c/glb/crane5",
+   "far": [
+    "live_crane"
+   ],
+   "baked": true
+  },
+  "crane8": {
+   "from": "../signature_c/glb/crane8",
+   "far": [
+    "live_crane"
+   ],
+   "baked": true
+  },
+  "theranos": {
+   "from": "../signature_c/glb/theranos",
+   "far": [
+    "live_ball"
+   ],
+   "baked": true
+  }
+ },
+ "things": {
+  "bridge": {
+   "from": "../street-out/glb/bridge"
+  },
+  "chargers": {
+   "from": "../engine/city-src/chargers"
+  }
+ },
+ "cab": {
+  "show": "../cab/cab3b_show.glb",
+  "ride": "../cab/cab3b_ride.glb",
+  "small": "../cab/cab3b_small.glb"
+ }
+}
